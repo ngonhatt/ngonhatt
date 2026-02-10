@@ -4,7 +4,8 @@
 🔧 Focus on ESP32, STM32, Embedded C/C++, IoT Systems  
 
 I am passionate about building real embedded systems, working close to hardware,
-and developing firmware for smart devices and IoT applications.
+developing firmware, and designing simple PCB boards for microcontroller-based systems
+and IoT applications.
 
 ---
 
@@ -14,7 +15,9 @@ and developing firmware for smart devices and IoT applications.
 - C / C++
 
 **Microcontrollers**
-- ESP32
+- ESP32 / ESP8266
+- Arduino Nano
+- 8051
 - STM32 (Bare-metal, no HAL experience)
 
 **Communication Protocols**
@@ -34,6 +37,11 @@ and developing firmware for smart devices and IoT applications.
 - VS Code
 - PlatformIO
 - GCC / Makefile
+
+**PCB & Hardware Design**
+- Schematic design for complete microcontroller-based systems
+- Single-layer (1-layer) PCB layout
+- System-level component placement and signal routing
 
 ---
 
@@ -72,10 +80,10 @@ and developing firmware for smart devices and IoT applications.
 ---
 
 ## 📈 What I'm Improving
-- RTOS fundamentals
-- Embedded Linux basics
-- Code optimization & debugging
+- Firmware architecture & code structuring
+- Debugging techniques for embedded systems
 - Reading datasheets & reference manuals
+- Improving PCB layout practices
 
 ---
 
