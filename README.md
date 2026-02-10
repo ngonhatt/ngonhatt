@@ -1,16 +1,84 @@
-## Hi there 👋
+# 👋 Hi, I'm Ngo Hoang Minh Nhat
 
-<!--
-**ngonhatt/ngonhatt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Embedded / Firmware Engineer (Fresher)  
+🔧 Focus on ESP32, STM32, Embedded C/C++, IoT Systems  
 
-Here are some ideas to get you started:
+I am passionate about building real embedded systems, working close to hardware,
+and developing firmware for smart devices and IoT applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Technical Skills
+
+**Programming**
+- C / C++
+
+**Microcontrollers**
+- ESP32
+- STM32 (Bare-metal, no HAL experience)
+
+**Communication Protocols**
+- UART
+- I2C
+- SPI
+
+**IoT & Embedded Systems**
+- ESPHome
+- Home Assistant
+- Firebase Integration
+- PWM Control
+- Sensor Integration
+
+**Tools**
+- Git / GitHub
+- VS Code
+- PlatformIO
+- GCC / Makefile
+
+---
+
+## 🚀 Featured Projects
+
+### 🏠 Smart Home System using ESP32
+- PWM control for lights, fans, and air conditioner
+- Servo motor control for curtain (360° servo)
+- Sensors: DHT11, MQ2 Gas, Rain Sensor
+- Auto / Manual control logic
+- Integrated with Home Assistant via ESPHome  
+
+🔗 Repository: https://github.com/ngonhatt/esp32-smart-home
+
+---
+
+### 🚗 Intelligent Parking System
+- RFID card scanning and vehicle identification
+- Automatic image capture
+- License plate recognition
+- Automatic & manual barrier control
+- Vehicle data management using Excel  
+
+🔗 Repository: https://github.com/ngonhatt/intelligent-parking-system
+
+---
+
+### ⚙️ STM32 Bare-metal Projects
+- STM32F411 firmware without HAL / STM32CubeIDE
+- Toolchain: arm-none-eabi-gcc + Makefile
+- DHT11 temperature & humidity sensor
+- LCD 16x2 via I2C  
+
+🔗 Repository: https://github.com/ngonhatt/stm32-baremetal
+
+---
+
+## 📈 What I'm Improving
+- RTOS fundamentals
+- Embedded Linux basics
+- Code optimization & debugging
+- Reading datasheets & reference manuals
+
+---
+
+## 📫 Contact
+- GitHub: https://github.com/ngonhatt
+- Email: minhnhat.embedded@gmail.com
