@@ -81,4 +81,4 @@ and developing firmware for smart devices and IoT applications.
 
 ## 📫 Contact
 - GitHub: https://github.com/ngonhatt
-- Email: minhnhat.embedded@gmail.com
+- Email: ngonhat2003@gmail.com
